@@ -1,19 +1,19 @@
-# Junis 插画参考图索引
+# Illustration Reference Index
 
-来自 29 页的内部参考 PPT。源文件第 1 页按「怎么画」与「表达什么」整理。编号 001–132 对应视觉风格，133–144 对应概念和叙事。
+The internal reference deck runs to 29 slides. Slide 1 introduces two dimensions: how to draw the illustration and what it communicates. References 001–132 cover visual treatment. References 133–144 cover concepts and storytelling.
 
-[原始 PPT](https://hoffman1.sharepoint.com/sites/APACDesign/_layouts/15/Doc.aspx?sourcedoc=%7BAD4D8529-5E14-4EC8-AC56-D9A611D152D2%7D&file=HA_Brand_Illustration_Reference_Review.pptx&action=edit&mobileredirect=true&web=1)
+[Source deck](https://hoffman1.sharepoint.com/sites/APACDesign/_layouts/15/Doc.aspx?sourcedoc=%7BAD4D8529-5E14-4EC8-AC56-D9A611D152D2%7D&file=HA_Brand_Illustration_Reference_Review.pptx&action=edit&mobileredirect=true&web=1)
 
-## 第 1 页总览
+## Overview, slide 1
 
-- 视觉风格（怎么画）涉及人物比例、五官、纹理，以及 3D 与照片，共 132 个编号。
-- 概念参考（表达什么）涉及视觉隐喻、叙事、传播及 PR 相关主题，共 12 个编号。
+- Visual treatment covers character proportions, facial features, textures, 3D, and photography across 132 numbered references.
+- Concept references cover visual metaphor, storytelling, communications, and PR themes across 12 numbered references.
 
-[总览图 1](overview/overview-1.jpg) · [总览图 2](overview/overview-2.jpg) · [总览图 3](overview/overview-3.jpg) · [总览图 4](overview/overview-4.jpg)
+[Overview image 1](overview/overview-1.jpg) · [Overview image 2](overview/overview-2.jpg) · [Overview image 3](overview/overview-3.jpg) · [Overview image 4](overview/overview-4.jpg)
 
-## 3D 与照片拼贴（001–006）
+## 3D and photo collage (001–006)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [001](3d-and-photo/001.jpg) | 2 | collage style_photo or 3D.jpg |
 | [002](3d-and-photo/002.jpg) | 2 | halftone dot_3D 02.jpg |
@@ -22,9 +22,9 @@
 | [005](3d-and-photo/005.jpg) | 2 | halftone dot_color block_3D.jpg |
 | [006](3d-and-photo/006.jpg) | 2 | paper cutting_3D.jpg |
 
-## 人物比例、体型和动作（007–040）
+## Character proportions, body types, and poses (007–040)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [007](character-proportions/007.jpg) | 3 | Character proportions_45-degree angle.jpg |
 | [008](character-proportions/008.jpg) | 3 | Character proportions_businessperson 01.jpg |
@@ -61,9 +61,9 @@
 | [039](character-proportions/039.jpg) | 8 | Character proportions_walking_Front and side 01.jpg |
 | [040](character-proportions/040.jpg) | 8 | Character proportions_walking_Front and side 02.jpg |
 
-## 五官与表情（041–052）
+## Facial features and expressions (041–052)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [041](facial-features/041.jpg) | 9 | facial features A.jpg |
 | [042](facial-features/042.jpg) | 9 | facial features B.jpg |
@@ -78,34 +78,34 @@
 | [051](facial-features/051.jpg) | 10 | facial features L.jpg |
 | [052](facial-features/052.jpg) | 10 | facial features M.jpg |
 
-## 品牌色拓印与划痕（053–056）
+## Brand color rubbings and scratch marks (053–056)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [053](brand-textures/053.png) | 11 | #182d43 rubbing.png |
 | [054](brand-textures/054.png) | 11 | #182d43 scratches.png |
 | [055](brand-textures/055.png) | 11 | #6103b9 rubbing.png |
 | [056](brand-textures/056.png) | 11 | #D2Eb00 rubbing.png |
 
-## 画笔笔触（057–058）
+## Brush marks (057–058)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [057](brushstroke/057.jpg) | 12 | brushstroke 01.jpg |
 | [058](brushstroke/058.jpg) | 12 | brushstroke 02.jpg |
 
-## 画布（059–062）
+## Canvas (059–062)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [059](canvas/059.jpg) | 13 | canvas 01.jpg |
 | [060](canvas/060.jpg) | 13 | canvas 02.jpg |
 | [061](canvas/061.jpg) | 13 | canvas 03.jpg |
 | [062](canvas/062.jpg) | 13 | canvas 04.jpg |
 
-## 蜡笔（063–073）
+## Crayon (063–073)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [063](crayon/063.jpg) | 14 | crayon 01.jpg |
 | [064](crayon/064.jpg) | 14 | crayon 02.jpg |
@@ -119,17 +119,17 @@
 | [072](crayon/072.jpg) | 15 | crayon 10.jpg |
 | [073](crayon/073.jpg) | 15 | crayon 11.jpg |
 
-## 半调网点（074–076）
+## Halftone dots (074–076)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [074](halftone/074.jpg) | 16 | halftone dot 01.jpg |
 | [075](halftone/075.jpg) | 16 | halftone dot 02.jpg |
 | [076](halftone/076.jpg) | 16 | halftone dot 03.jpg |
 
-## 颗粒与噪点（077–086）
+## Grain and noise (077–086)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [077](noise/077.jpg) | 17 | noise 01.jpg |
 | [078](noise/078.jpg) | 17 | noise 02.jpg |
@@ -142,9 +142,9 @@
 | [085](noise/085.jpg) | 18 | noise 09.jpg |
 | [086](noise/086.jpg) | 18 | noise 10.jpg |
 
-## 纸纹（087–094）
+## Paper texture (087–094)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [087](paper/087.jpg) | 19 | paper 01.jpg |
 | [088](paper/088.jpg) | 19 | paper 02.jpg |
@@ -155,9 +155,9 @@
 | [093](paper/093.jpg) | 20 | paper 07.jpg |
 | [094](paper/094.jpg) | 20 | paper 08.jpg |
 
-## 拓印（095–105）
+## Rubbings (095–105)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [095](rubbing/095.jpg) | 21 | rubbing 01.jpg |
 | [096](rubbing/096.jpg) | 21 | rubbing 02.jpg |
@@ -171,9 +171,9 @@
 | [104](rubbing/104.jpg) | 22 | rubbing 10.jpg |
 | [105](rubbing/105.jpg) | 22 | rubbing 11.jpg |
 
-## 划痕（106–111）
+## Scratch marks (106–111)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [106](scratches/106.jpg) | 23 | scratches 01.jpg |
 | [107](scratches/107.jpg) | 23 | scratches 02.jpg |
@@ -182,9 +182,9 @@
 | [110](scratches/110.jpg) | 23 | scratches 05.jpg |
 | [111](scratches/111.jpg) | 23 | scratches 06.jpg |
 
-## 水彩（112–132）
+## Watercolor (112–132)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [112](watercolor/112.jpg) | 24 | watercolor 01.jpg |
 | [113](watercolor/113.jpg) | 24 | watercolor 02.jpg |
@@ -208,9 +208,9 @@
 | [131](watercolor/131.jpg) | 27 | watercolor 20.jpg |
 | [132](watercolor/132.jpg) | 27 | watercolor 21.jpg |
 
-## 叙事与视觉隐喻（133–144）
+## Storytelling and visual metaphor (133–144)
 
-| 参考 | PPT 页 | 原文件名 |
+| Reference | Slide | Original filename |
 | --- | ---: | --- |
 | [133](conceptual/133.jpg) | 28 | build trust together.jpeg |
 | [134](conceptual/134.jpg) | 28 | Data Becomes Prey.jpeg |
@@ -225,8 +225,8 @@
 | [143](conceptual/143.jpg) | 29 | Story Discovery.jpeg |
 | [144](conceptual/144.jpg) | 29 | Thought Leadership.jpeg |
 
-## 系列试稿
+## Series studies
 
-同系列校准用。
+Illustration studies for visual calibration.
 
-[拼桥](series-examples/bridge.png) · [涟漪](series-examples/ripples.png)
+[Building a Bridge](series-examples/bridge.png) · [Ripples](series-examples/ripples.png)
