@@ -1,55 +1,55 @@
-# Hoffman Agency 品牌插画生成规范
+# Hoffman Agency Illustration Guidelines
 
-版本 0.3 · 团队试用
+Team trial, version 0.3.
 
-## 输入与输出
+## Brief and deliverable
 
-本规范适用于任何需要品牌插画的场景，例如社媒配图、演示文稿、文章封面、网站或印刷物。以每次生成指令指定的用途、尺寸、宽高比、画幅方向和留白位置为准。指令未指定尺寸或比例时，根据当次用途和内容选择合适的画幅。只有在交付所需的规格无法推断时，再确认尺寸或比例。构图按当次画幅安排，并根据排版需求预留文字或 Logo 区域。交付一张插画，图片内的标题、正文和 Logo 由后续排版添加。
+Use these guidelines wherever a brand illustration is needed, including social media, presentations, article covers, websites, and print. Follow the requested use, dimensions, aspect ratio, orientation, and placement of negative space. If the brief leaves dimensions or aspect ratio open, choose a format that fits the use and subject. Ask for specifications only when the deliverable requires them and they cannot be inferred. Compose for the chosen format and leave room for text or the logo as needed. Deliver one illustration. Add headlines, body copy, and logos during layout.
 
-## 素材来源
+## Reference materials
 
-从 [完整参考图索引](reference/INDEX.md)定位可直接打开的原图。编号 001–132 给出视觉做法，133–144 给出概念与叙事方法。整份参考库参与每次选图，实际传给生图工具的图片按当次画面需要选取。
+Use the [complete reference index](reference/INDEX.md) to locate the original image files. References 001–132 cover visual treatment. References 133–144 cover concepts and storytelling. Select images from the full library based on what the scene needs.
 
-身体比例以[人物比例参考 007–040](reference/character-proportions/)为准。参考图中的现成构图、角色和隐喻用来分析画法和表达方法，按新题材重新设计。
+Use [character proportions references 007–040](reference/character-proportions/) to establish body proportions. Study how the reference images use compositions, characters, and metaphors, then develop original treatments for the new subject.
 
-## 每次生成的顺序
+## Generation workflow
 
-1. **解释题材。** 从同事的描述提取一个可画的关系或态度。比如「听见最轻的意见」可以借由一个人投入注意力的小动作来传达。用[概念与叙事参考 133–144](reference/conceptual/)中相关的图研究怎样把抽象信息转成物件、行动、视线、尺度或画面关系，再设计自己的隐喻。
-2. **确定人物与构图。** 有人物时，从[人物比例参考 007–040](reference/character-proportions/)打开能对应姿态、视角和体型的全身参考。先根据头和肩、躯干和腿、四肢粗细和重心建立剪影，按下方「人物比例与夸张幅度」校准剪影，再查阅[五官参考 041–052](reference/facial-features/)，按下方「人物造型与用线」设计表情和轮廓。多人时保留有意义的头身、肩宽、体型和重心差异。画半身时仍从合理的全身关系推导。画面以物件为主时，从对应的材质、概念和构图参考中取用图像。
-3. **确定技法与材质。** 按下面的材质表逐个看画面中的关键对象。记录「对象、参考编号、落点、方向、颗粒粗细和疏密」。如果题材或媒介适合，可以从 001–006 借鉴剪纸式叠层、照片与图形的衔接、3D 形体或网点的处理。默认系列使用二维编辑插画。采用完整的照片拼贴或 3D 表达时，以媒介或用户明确要求为准。
-4. **传入实际参考图并生成。** 将画面说明和已打开的少量关键原图一起传给支持图像参考的生图工具，每张图标明用途。有角色的图优先保住身体比例参考。以此仓库为本次设计系统的来源。图片打不开或无法传入生图工具时，先说明卡在哪一步。用到的参考编号以实际传给生图工具的图像为准。用户同意纯文字试画时，明确标记这次仅按文字规则出图。
-5. **检查成图。** 核对成图的尺寸、宽高比和留白是否符合当次需求。再看缩略图是否有一个清楚的视觉焦点和故事动作，再看人物剪影的比例变化是否可读、动作是否自然、人物的表情和轮廓是否各有特点，以及材质落点和颜色。修改局部时沿用当前稿件的画法和角色。
+1. **Interpret the brief.** Identify a relationship or attitude that can be shown visually. For example, making space for the quietest opinion might come across through a small gesture of attention. Browse [concept and storytelling references 133–144](reference/conceptual/) to see how objects, actions, eye lines, scale, and spatial relationships communicate an idea. Develop an original visual metaphor.
+2. **Build the characters and composition.** For scenes with people, open full-body [character proportions references 007–040](reference/character-proportions/) that fit the pose, viewpoint, and body type. Establish each silhouette through the relative size of the head and shoulders, the lengths of the torso and legs, limb thickness, and weight distribution. Use the proportion guidance below, then consult [facial features references 041–052](reference/facial-features/) and the character drawing guidance for expressions and contours. Vary head-to-body proportions, shoulder widths, builds, and weight shifts across the cast. Base cropped or half-length figures on a plausible full-body pose. For object-led scenes, choose the relevant material, concept, and composition references.
+3. **Choose techniques and textures.** Use the texture table to plan key objects. Identify each object, its reference number, where the texture goes, which way the mark runs, and how coarse or dense it should be. References 001–006 can inform cut-paper layering, the transition between photographs and graphic shapes, 3D forms, or halftone effects when they suit the subject or medium. The default is 2D editorial illustration. Use full photo collage or 3D when the medium calls for it or the brief requests it.
+4. **Pass the actual reference images to the generator.** Use this repository as the design source. Send the scene brief and a small selection of original images to an image-generation tool that supports visual references. Identify what each image is for and prioritize body proportions when the illustration includes people. If the images cannot be opened or passed to the generator, state where the workflow stopped. Report only reference numbers whose images were actually passed to the generator. If the user agrees to a text-only trial, label it as such.
+5. **Review the result.** Check the dimensions, aspect ratio, and negative space against the brief. At thumbnail size, look for a clear focal point and an action that tells the story. Check that the stylized silhouettes are readable, expressions are distinct, and poses make physical sense. Trace overlapping limbs from their joints to their hands or feet, and check contact with seats, floors, and props. Review the placement of texture and color. For a local revision, carry forward the current drawing style and characters.
 
-## 人物比例与夸张幅度
+## Character proportions and stylization
 
-- 默认采用有明显插画感的成人比例。头部相对肩和躯干稍小，手臂或上身可以略修长。每位人物选一两处比例变化，让剪影在缩略图里也能读出来。夸张程度随角色和姿势调整。
-- 多人画面用肩宽、躯干轮廓和重心区分人物。修长的人物可以站得更高、倾身更明显。坐姿人物可以重心更低，衣袖和躯干轮廓更饱满。根据场景保留体型差异。
-- 脖子、肩、肘、腕的连接保持连贯，手与道具的接触符合动作。保留成人面部特征。避免过小的头、过长的脖子、橡皮管般弯曲的手臂，以及为了夸张而失去支撑的躯干。
-- [人物剪影参考 022](reference/character-proportions/022.jpg)可用于观察体型和剪影的变化，[姿态与手势参考 030](reference/character-proportions/030.jpg)可用于观察坐姿、站姿和手臂的节奏。结合当次姿态从[人物比例参考 007–040](reference/character-proportions/)选图，按本节校准夸张幅度。
+- Use visibly stylized adult proportions. Heads can be slightly smaller in relation to the shoulders and torso, and arms or torsos can be slightly longer. Choose one or two adjustments per person so the silhouette reads at thumbnail size. Calibrate the degree of stylization to the character and pose.
+- Distinguish people through shoulder width, torso shape, and weight distribution. A tall, lean figure can stand higher and lean farther into an action. A seated figure can have a lower center of gravity, fuller sleeves, and a rounder torso. Vary the body types as the scene calls for.
+- Keep joints and limb connections anatomically plausible and the person's weight supported. Hands should make credible contact with props, and seated poses should read clearly from pelvis to feet. Keep adult facial features. Avoid tiny heads, overly long necks, rubbery arms, or torsos with implausible bends.
+- Use [silhouette reference 022](reference/character-proportions/022.jpg) to study body shapes and [pose and gesture reference 030](reference/character-proportions/030.jpg) to study sitting, standing, and arm placement. Choose additional images from [references 007–040](reference/character-proportions/) to fit the pose and use these guidelines to calibrate the degree of stylization.
 
-## 人物造型与用线
+## Character shapes and linework
 
-- 每个人物先定一条动作主线，再设计一两处有辨识度的形状转折。用尖角、短折线、长弧线和宽窄变化做出节奏。比如一人的鼻梁与袖口可以偏利落，另一人的脸颊和衣袖可以偏圆，并在发卷或眉眼留一点不对称。按角色和动作变化这些造型。
-- 五官用少量有方向的笔画表达视线和神态。侧脸、眉眼和嘴角可以各有特点，手指可以概括为几笔，但动作仍须看得懂。避免每个人沿用相同的圆脸、点眼和微笑。
-- 衣服先用大色块交代体积和剪影。领口、袖口、肘弯等关键转折用几笔有粗细、轻重或断续变化的干笔勾出。色块边界已经清楚的地方可以省掉描边。纹理按下方材质规则分配，五官和手势保持清晰。
-- [人物剪影参考 022](reference/character-proportions/022.jpg)用来观察剪影的宽窄和直曲变化，[姿态与手势参考 030](reference/character-proportions/030.jpg)用来观察松弛的手势和少笔的表情。沿用本规范的人物比例，借用这些画法为每个题材重新设计角色。
+- Start each figure with a line of action and one or two distinctive changes of contour. Use sharp corners, short bends, long arcs, and shifts in width to create rhythm. One figure might have a sharp nose and cuff, while another has a softer cheek and sleeve with a slightly uneven curl or brow. Vary these features by character and action.
+- Describe gaze and expression with a few directional marks. Give profiles, brows, eyes, and mouths individual character. Simplify fingers while keeping the gesture legible. Avoid giving everyone the same round face, dot eyes, and smile.
+- Build clothing volume and silhouette with broad blocks of color. Describe key turns at the collar, cuff, or elbow with a few dry strokes that vary in weight or break along the edge. Let a clear color boundary serve as the edge where possible. Apply texture by material and keep faces and gestures legible.
+- Study changes in width, straight edges, and curves in [silhouette reference 022](reference/character-proportions/022.jpg). Look at relaxed gestures and economical expressions in [pose and gesture reference 030](reference/character-proportions/030.jpg). Use those drawing techniques to develop new characters within the proportions above.
 
-## 逐对象选笔触
+## Brushwork and texture by object
 
-不同对象可以有不同的材质。先看它们在故事中承担什么，再决定纹理的可见程度。焦点处可以最明显，次要区域更轻，标题留白保持干净。
+Choose texture according to what each object does in the story. Make it most visible at the focal point, lighten it in supporting areas, and keep space reserved for titles clean.
 
-| 画面对象或需要 | 可查的参考 | 处理方式 |
+| Object or effect | References | Treatment |
 | --- | --- | --- |
-| 品牌主色块、表面磨擦 | 053–056、095–105、106–111 | 拓印或少量划痕收在实色色块中，顺着边缘和形体走。 |
-| 水波、风、位移 | 057–058、063–073、106–111 | 干刷或蜡笔沿运动方向，从起点或重点处向外减弱。 |
-| 布料、手工物件 | 059–062、063–073 | 画布纹或短排线顺着褶皱，清楚的脸和手保留更平整的区域。 |
-| 拼接的纸、卡片、印刷物 | 074–076、087–094、095–105 | 纸纤维或拓印放在裁切边；需要印刷质感时局部用稀疏网点。 |
-| 安静的背景、空气感、远近 | 077–086、087–094、112–132 | 用轻颗粒、纸纹或局部水彩。随深度、光线或距离改变密度和尺度。 |
-| 叠层或软硬材质的反差 | 001–006、059–062、112–132 | 按题材借鉴剪裁面、画布或水彩边界，让不同材质可辨，同时保持主次关系。 |
+| Brand color blocks and rubbed surfaces | 053–056, 095–105, 106–111 | Keep rubbed texture or a few scratch marks inside solid color blocks. Follow the contours and edges. |
+| Ripples, wind, and movement | 057–058, 063–073, 106–111 | Run dry-brush or crayon marks in the direction of motion. Let them fade away from the source or focal point. |
+| Fabric and handmade objects | 059–062, 063–073 | Follow the folds with canvas texture or short hatching. Keep faces and hands clearer and flatter. |
+| Joined paper, cards, and printed matter | 074–076, 087–094, 095–105 | Place paper fibers or rubbing texture near cut edges. Use sparse local halftone when the object needs a printed feel. |
+| Quiet backgrounds, atmosphere, and depth | 077–086, 087–094, 112–132 | Use fine grain, paper texture, or contained watercolor. Vary density and scale with distance, depth, or light. |
+| Layers and contrasting materials | 001–006, 059–062, 112–132 | Use cut edges, canvas, or watercolor boundaries where appropriate. Make the different materials readable and maintain a clear focal point. |
 
-## 系列里的固定部分
+## Shared visual rules
 
-- 人物为成人编辑插画，采用可辨认的比例夸张，姿势和剪影体现不同体型。用有辨识度的轮廓和简练的用线处理五官、视线与手势，让姿态推动故事。
-- 深蓝 `#182D43` 提供笔线与深色块，亮黄绿 `#D2EB00` 强调焦点，米白提供留白。需要次要色时可少量用蓝绿 `#145F7B`。品牌色纹理页中的其他色样只在符合当次主题及版面时使用。
-- 构图围绕一个视觉隐喻，留出阅读空间。纹理在对象、局部色块或轮廓里体现，画面避免均匀噪点、光滑渐变和无关装饰。
-- 按人物画法、品牌色和笔触规则检查画风是否一致。题材、人物、姿势、道具、纹理分配和隐喻可以随每次需求变化。
+- Draw adults in an editorial style with recognizable stylization. Differentiate body types through pose and silhouette. Use distinctive contours and economical lines for faces, eye lines, and gestures. Let posture help tell the story.
+- Use deep navy `#182D43` for lines and dark color blocks, bright yellow-green `#D2EB00` for emphasis, and warm off-white for negative space. Use a little blue-green `#145F7B` when a secondary color is useful. Use other swatches from the brand texture references when they suit the subject and layout.
+- Build the composition around one visual metaphor and leave room for reading. Place texture inside objects, in local color blocks, or along contours. Avoid uniform noise, smooth gradients, and unrelated decoration.
+- Check consistency against the guidelines for character drawing, brand colors, and brushwork. Subjects, characters, poses, props, textures, and metaphors can change with each brief.
