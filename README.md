@@ -1,19 +1,18 @@
 # Hoffman Illustration Design System
 
-团队试用版 0.3。收录 Junis 参考 PPT 的全部 144 张编号参考图，以及两张系列试稿。插画规则适用于品牌概念稿，当前以方形社媒图为试用场景。
+Team trial, version 0.3. This repository contains all 144 numbered images from the illustration reference deck. Use the guidelines to create brand illustrations for social media, presentations, article covers, websites, print, and other formats. The brief for each illustration determines its dimensions and aspect ratio.
 
 ## How do I use it?
 
-Copy the URL of this repository and tell your AI it is a design system you want to apply. Start with [DESIGN.md](DESIGN.md), then open the relevant visual files from the [reference index](reference/INDEX.md).
+Copy the URL of this repository and tell your AI that it is the design system you want to apply. Start with [DESIGN.md](DESIGN.md), then open the relevant image files from the [reference index](reference/INDEX.md).
 
-> Use this design system: [paste the repository URL]. Create a square Facebook illustration about making space for the quietest opinion. Keep the artwork free of text.
+> Use this design system [paste the repository URL] to create an illustration about making space for the quietest opinion. Keep the artwork free of text.
 
-For the first test, ask the AI to name the reference numbers it actually opened for character shape, texture and the concept. The AI needs access to the repository and a way to pass its selected image files to the image generator. If you cannot open the image files and pass them to the image generator, report that limitation before drawing. Use this repository as the source for this workflow.
+For the first test, ask the AI which numbered images it actually passed to the image generator for character proportions, texture, and concept. The AI needs permission to open the repository and a way to pass the image files to the generator. If either step fails, report where it stopped before drawing. Use this repository as the source for the workflow.
 
-## 文件
+## Files
 
-- [DESIGN.md](DESIGN.md) 供 AI 读取，定义如何选图和生图。
-- [参考图索引](reference/INDEX.md) 按 14 类列出所有图片编号、PPT 页码和原文件名，可以逐张打开。
-- [拼桥](reference/series-examples/bridge.png)与[涟漪](reference/series-examples/ripples.png)是系列试稿，用于校准表情、配色和叙事尺度。
+- [DESIGN.md](DESIGN.md) explains how to select references, generate illustrations, and check the result.
+- The [reference index](reference/INDEX.md) lists 14 categories and links each numbered image to its deck page and original filename.
 
-Junis 的原稿标有 Internal Review。上传到团队可访问的私有仓库，并让测试用的 AI 获得对应读取权限。
+The source deck is marked Internal Review. Keep the repository private and give the tools used for testing access to the relevant files.
